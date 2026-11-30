@@ -16,6 +16,7 @@ const repositoryUrl = 'https://github.com/houyanchao/dsh-open-model';
 const npmRegistry = 'https://registry.npmjs.org/';
 const publishedVersion = /^\d+\.\d+\.\d+(?:-[\da-z-]+(?:\.[\da-z-]+)*)?(?:\+[\da-z-]+(?:\.[\da-z-]+)*)?$/i;
 const recommendedPlugins = [
+  { name: 'dsh-tab-plugin', description: 'tabPluginDescription' },
   { name: 'dsh-timeline', description: 'timelineDescription' },
   { name: 'dsh-use-chatgpt', description: 'chatgptDescription' },
   { name: 'timeline', description: 'browserDescription', stores: [
@@ -75,6 +76,7 @@ const messages = {
     updateTitle: '有新版本',
     updateDetails: '查看更新',
     otherPlugins: '作者的其他插件',
+    tabPluginDescription: '像浏览器一样，每个会话一个标签，高效切换。',
     timelineDescription: '为 DSH 对话添加提问时间轴、收藏夹、提示词库和多格式导出。',
     chatgptDescription: '让 DSH 直接使用你的 ChatGPT 套餐额度。',
     browserDescription: '为 ChatGPT、Gemini、DeepSeek 等网页添加对话时间轴、收藏夹和提示词库。',
@@ -129,6 +131,7 @@ const messages = {
     updateTitle: 'Update available',
     updateDetails: 'View update',
     otherPlugins: 'More plugins by this author',
+    tabPluginDescription: 'Give each conversation its own tab and switch between them like browser tabs.',
     timelineDescription: 'Add a question timeline, bookmark folders, a prompt library, and chat exports to DSH.',
     chatgptDescription: 'Use your ChatGPT plan allowance directly in DSH.',
     browserDescription: 'Add a chat timeline, bookmarks, and a prompt library to ChatGPT, Gemini, DeepSeek, and other AI chat sites.',
