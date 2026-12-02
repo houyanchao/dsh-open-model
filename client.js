@@ -16,7 +16,7 @@ const repositoryUrl = 'https://github.com/houyanchao/dsh-open-model';
 const npmRegistry = 'https://registry.npmjs.org/';
 const publishedVersion = /^\d+\.\d+\.\d+(?:-[\da-z-]+(?:\.[\da-z-]+)*)?(?:\+[\da-z-]+(?:\.[\da-z-]+)*)?$/i;
 const recommendedPlugins = [
-  { name: 'dsh-tab-plugin', description: 'tabPluginDescription' },
+  { name: 'dsh-tab-bar', description: 'tabPluginDescription' },
   { name: 'dsh-timeline', description: 'timelineDescription' },
   { name: 'dsh-use-chatgpt', description: 'chatgptDescription' },
   { name: 'timeline', description: 'browserDescription', stores: [
