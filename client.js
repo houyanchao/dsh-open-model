@@ -76,7 +76,7 @@ const messages = {
     updateTitle: '有新版本',
     updateDetails: '查看更新',
     otherPlugins: '作者的其他插件',
-    tabPluginDescription: '像用浏览器一样管理对话。每个对话一个标签页，点一下就能切换。',
+    tabPluginDescription: '像浏览器一样，每个会话一个标签，高效切换。',
     timelineDescription: '为 DSH 对话添加提问时间轴、收藏夹、提示词库和多格式导出。',
     chatgptDescription: '让 DSH 直接使用你的 ChatGPT 套餐额度。',
     browserDescription: '为 ChatGPT、Gemini、DeepSeek 等网页添加对话时间轴、收藏夹和提示词库。',
